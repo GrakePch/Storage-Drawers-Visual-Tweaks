@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="storagedrawersvt"
+version="0.1.0"
+displayName="Storage Drawers Visual Tweaks"
+logoFile="sdvt_icon.png"
+description='''Visual tweaks for Storage Drawers: renders drawer front items as 3D items like vanilla item frames, instead of flat sprites. Addon for StorageDrawers (NeoForge 1.21.1).'''
+
+[[dependencies.storagedrawersvt]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+mandatory=true
+
+[[dependencies.storagedrawersvt]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+mandatory=true
+
+[[dependencies.storagedrawersvt]]
+modId="storagedrawers"
+type="required"
+versionRange="[13.11.4,14)"
+ordering="NONE"
+side="BOTH"
+mandatory=true

@@ -1,6 +1,6 @@
 package com.grakepch.storagedrawersvt;
 
-import net.minecraftforge.fml.common.Mod;
+import net.neoforged.fml.common.Mod;
 
 @Mod(StorageDrawersVT.MOD_ID)
 public class StorageDrawersVT

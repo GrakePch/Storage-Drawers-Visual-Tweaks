@@ -2,6 +2,7 @@
 build/
 .gradle/
 run/
+runs/
 out/
 *.class
 
@@ -22,3 +23,6 @@ Thumbs.db
 *.log
 # Third-party dependency jars (Storage Drawers etc.)
 libs/*.jar
+
+# Local Gradle user home (for sandbox builds)
+.gradle_home/
