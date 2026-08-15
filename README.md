@@ -1,29 +1,31 @@
 # Storage Drawers Visual Tweaks
 
-Storage Drawers 的视觉增强附属 Mod：把抽屉正面展示的物品从平面贴图改为类似原版物品展示框的 3D 渲染。
+A visual tweaks addon for Storage Drawers: renders the items/blocks shown on drawer fronts as **3D items** like vanilla item frames, instead of flat sprites.
 
-本仓库采用“主分支仅作为入口，实际版本代码按 Minecraft 版本分别维护”的结构。
+This repository uses a **branch-per-Minecraft-version** layout. The `master` branch is an entry point only and does not contain any version-specific code.
 
-## 分支说明
+## Branches
 
-| 分支 | 说明 | 状态 |
+| Branch | Description | Status |
 |---|---|---|
-| `master` | 仓库入口 / 文档，不包含实际版本代码 | 仅入口 |
-| `1.20.1` | Minecraft 1.20.1 Forge 版本 | 维护中 |
-| `1.21.1` | Minecraft 1.21.1 NeoForge 版本 | 维护中 |
+| `master` | Repository entry point / documentation only | Entry only |
+| `1.20.1` | Minecraft 1.20.1 Forge version | Maintained |
+| `1.21.1` | Minecraft 1.21.1 NeoForge version | Maintained |
 
-## 版本分支
+## Version Branches
 
 - [1.20.1](https://github.com/GrakePch/Storage-Drawers-Visual-Tweaks/tree/1.20.1)
 - [1.21.1](https://github.com/GrakePch/Storage-Drawers-Visual-Tweaks/tree/1.21.1)
 
-每个版本分支都包含自己的构建脚本、依赖、mod 元数据和源码。
+Each version branch contains its own build scripts, dependencies, mod metadata, and source code.
 
-## 发布规范
+## Release Conventions
 
-- 每个 Minecraft 版本使用独立分支维护；
-- 发布 tag 使用 `vX.Y.Z+mcX.Y.Z` 格式，例如 `v0.1.0+mc1.20.1`、`v0.2.0+mc1.21.1`；
-- 不同 Minecraft 大版本之间不直接合并代码。
+- Each Minecraft version is maintained on its own branch.
+- Release tags use the format `vX.Y.Z+mcX.Y.Z`, for example:
+  - `v0.1.0+mc1.20.1`
+  - `v0.2.0+mc1.21.1`
+- Do not directly merge code across different Minecraft major versions.
 
 ## License
 
