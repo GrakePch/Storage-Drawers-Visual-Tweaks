@@ -6,17 +6,17 @@ A visual tweaks addon for Storage Drawers: renders the items/blocks shown on dra
 
 ## Requirements
 
-- Minecraft 1.20.1 (Forge 47.x)
-- Storage Drawers 12.11.4+ (verified with 12.14.3 on 1.20.1)
-- Built with JDK 17
+- Minecraft 1.21.1 (NeoForge 21.1.x)
+- Storage Drawers 13.11.4+ (NeoForge 1.21.1)
+- Built with JDK 21
 
 ## Installation
 
-1. Make sure `StorageDrawers-forge-1.20.1-12.14.3.jar` is already in your mods folder.
+1. Make sure `StorageDrawers-neoforge-1.21.1-13.11.4.jar` is already in your mods folder.
 2. Put `storagedrawers-visual-tweaks-0.1.0.jar` into the mods folder.
 3. Launch the game.
 
-> Building from source requires the Storage Drawers jar in `libs/` (gitignored — download it from CurseForge yourself).
+> Building from source requires the Storage Drawers NeoForge 1.21.1 jar in `libs/` (gitignored — download it from CurseForge/Modrinth yourself).
 
 ## Configuration
 
@@ -37,14 +37,13 @@ src/main/java/com/grakepch/storagedrawersvt/
 ├── StorageDrawersVT.java                     # @Mod entry point
 └── mixin/BlockEntityDrawersRendererMixin.java # Core Mixin (replaces item rendering)
 src/main/resources/
-├── META-INF/mods.toml
-└── storagedrawersvt.mixins.json              # Mixin config (with refmap)
+├── META-INF/neoforge.mods.toml
+└── storagedrawersvt.mixins.json              # Mixin config
 ```
 
 ## Building
 
 ```bash
-export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
 ./gradlew build --no-daemon
 # Output: build/libs/storagedrawers-visual-tweaks-0.1.0.jar
 ```
